@@ -11,6 +11,7 @@ window.HOCHZEIT = {
   ort: "Heuriger Habacht",
   gemeinde: "Guntramsdorf",
   adresse: "Hauptstraße 38, 2353 Guntramsdorf",
+  breite: 48.05, laenge: 16.32,     // für die Wettervorhersage
 
   // Fotos vom Ort: [Datei, Beschreibung, Form]  (Form: breit, quer oder hoch)
   ortsfotos: [
@@ -60,8 +61,6 @@ window.HOCHZEIT = {
     ["img/foto-14.webp", "Urlaub in Norwegen", "hoch"],
     ["img/foto-15.webp", "Urlaub in Norwegen", "quer"],
     ["img/foto-16.webp", "Urlaub in Norwegen", "hoch"],
-    ["img/foto-17.webp", "Für unsere Einladung", "hoch"],
-    ["img/foto-18.webp", "Für unsere Einladung", "hoch"],
     ["img/foto-19.webp", "Urlaub in Umag", "quer"],
     ["img/foto-20.webp", "Urlaub in Umag", "quer"]
   ]
