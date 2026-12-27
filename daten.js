@@ -52,6 +52,7 @@ window.HOCHZEIT = {
     ["img/foto-16.webp", "Urlaub in Norwegen"],
     ["img/foto-17.webp", "Für unsere Einladung"],
     ["img/foto-18.webp", "Für unsere Einladung"],
-    ["img/foto-19.webp", "Urlaub in Umag"]
+    ["img/foto-19.webp", "Urlaub in Umag"],
+    ["img/foto-20.webp", "Urlaub in Umag"]
   ]
 };
