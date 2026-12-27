@@ -35,12 +35,12 @@ window.HOCHZEIT = {
     { zeit: "02:00", was: "Sperrstunde",            bild: "uhr",     text: "" }
   ],
 
-  // Am Tag der Trauung erreichbar
+  // Am Tag der Trauung erreichbar  (text: ein Satz über die Person, darf leer bleiben)
   kontakte: [
-    { name: "Vanessa",     telefon: "0664 4201479" },
-    { name: "Ann-Kathrin", telefon: "0664 1006082" },
-    { name: "Noah",        telefon: "0676 3142566" },
-    { name: "Jakob",       telefon: "0690 10116660" }
+    { name: "Vanessa",     rolle: "Trauzeugin", telefon: "0664 4201479",  text: "" },
+    { name: "Noah",        rolle: "Trauzeuge",  telefon: "0676 3142566",  text: "" },
+    { name: "Ann-Kathrin", rolle: "Schwester",  telefon: "0664 1006082",  text: "" },
+    { name: "Jakob",       rolle: "Bruder",     telefon: "0690 10116660", text: "" }
   ],
 
   // Fotos der Reihe nach: [Datei, Bildunterschrift, Form]  (Form: quer oder hoch)

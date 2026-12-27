@@ -11,17 +11,18 @@
 <meta property="og:title" content="Lukas &amp; Marie-Christine heiraten">
 <meta property="og:description" content="Samstag, 13. Februar 2027 · 14 Uhr · Heuriger Habacht, Guntramsdorf. Tippe auf das Siegel, um die Einladung zu öffnen.">
 <meta property="og:url" content="https://lukasundmariechristine.github.io/">
-<meta property="og:image" content="https://lukasundmariechristine.github.io/og.jpg?v=4">
+<meta property="og:image" content="https://lukasundmariechristine.github.io/og.jpg?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#EFD8CB">
+<meta name="theme-color" content="#D5E0C8">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Hochzeit L&amp;M">
 <link rel="preload" as="image" href="img/seal.webp">
+<link rel="preload" as="image" href="img/girlande.svg">
 <link rel="preload" as="image" href="img/relief-top.webp">
 <link rel="preload" as="image" href="img/relief-bottom.webp">
 <link rel="preload" as="image" href="img/relief-vine.webp">
@@ -30,7 +31,7 @@
 <!--/pages-only-->
 <title>Hochzeit von Lukas &amp; Marie-Christine</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23EADBC6'/%3E%3Ccircle cx='50' cy='50' r='32' fill='none' stroke='%23C8A06A' stroke-width='3'/%3E%3Cpath d='M50 70C38 61 31 55 31 47c0-6 5-10 10-10 4 0 7 2 9 5 2-3 5-5 9-5 5 0 10 4 10 10 0 8-7 14-19 23z' fill='%23C8A06A'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23FBF8F0'/%3E%3Ccircle cx='50' cy='50' r='32' fill='none' stroke='%238A9C78' stroke-width='3'/%3E%3Cpath d='M50 70C38 61 31 55 31 47c0-6 5-10 10-10 4 0 7 2 9 5 2-3 5-5 9-5 5 0 10 4 10 10 0 8-7 14-19 23z' fill='%23B56F78'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=EB+Garamond:ital,wght@0,400..600;1,400..600&family=Pinyon+Script&display=swap">
@@ -876,7 +877,7 @@ body::after { right: calc(50% - 33rem - 10.5rem); }
 .ko { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 46rem; }
 }
 .names span:not(.amp), .lede em { hyphens: none; }
-#intro { --paper: #F2ECE4; --card: #FBF8F3; --ink: #2A201C; --ink-soft: #6C5E55; --rule: rgba(42, 32, 28, .16); }
+#intro { --wax: #A05A64; --wax-deep: #874650; }
 body { overflow-x: clip; }
 .label, .eyebrow { color: var(--wax); }
 h2 { color: #4B5B3F; }
@@ -947,6 +948,48 @@ main::before { border-color: rgba(138, 156, 120, .45); z-index: 1; }
 .hero > .arch { margin-bottom: 4rem; }
 .arch .girlande { bottom: -62px; }
 }
+/* Umschlag: Salbei dahinter, Babyrosa außen, Salbei innen, Karte in Ivory */
+#intro { background: var(--noise), radial-gradient(60% 42% at 50% 46%, rgba(255, 254, 248, .75), rgba(255, 254, 248, 0) 74%), radial-gradient(130% 95% at 50% 42%, #E6ECDD 0%, #CAD5BD 52%, #A9B898 100%); }
+.bokeh i { background: radial-gradient(circle, rgba(255, 246, 244, .75) 0, rgba(250, 224, 222, .34) 42%, rgba(250, 224, 222, 0) 70%); }
+.intro__title, .intro__hint { color: #46563A; text-shadow: 0 1px 8px rgba(255, 254, 248, .7); }
+.intro__title b { color: #4F6143; }
+.intro__title small { color: #8C4953; opacity: 1; }
+.intro__title::after { background: linear-gradient(90deg, rgba(140, 73, 83, 0), rgba(140, 73, 83, .6), rgba(140, 73, 83, 0)); }
+.intro__loading i { background: #6B7E5B; }
+.e-back { background: var(--tex) 0 0 / 192px repeat, linear-gradient(to bottom, #E3C0BF, #EED2D0 60%); box-shadow: 0 2px 3px rgba(62, 74, 50, .16), 0 22px 40px -8px rgba(62, 74, 50, .38), 0 46px 90px -24px rgba(52, 64, 42, .4); }
+.liner { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23F3F7EC' stroke-opacity='.42' stroke-width='.8' stroke-linecap='round'%3E%3Cpath d='M10 17V5M30 37V25'/%3E%3C/g%3E%3Cg fill='%23F3F7EC' fill-opacity='.5'%3E%3Cpath d='M10 13c-4 0-5-2-5-4 3 0 5 1 5 4zM10 13c4 0 5-2 5-4-3 0-5 1-5 4zM10 8c-3 0-4-2-4-3.500 2.500 0 4 1 4 3.500zM10 8c3 0 4-2 4-3.500-2.500 0-4 1-4 3.500zM30 33c-4 0-5-2-5-4 3 0 5 1 5 4zM30 33c4 0 5-2 5-4-3 0-5 1-5 4zM30 28c-3 0-4-2-4-3.500 2.500 0 4 1 4 3.500zM30 28c3 0 4-2 4-3.500-2.500 0-4 1-4 3.500z'/%3E%3C/g%3E%3Cg fill='%23F3CFCE' fill-opacity='.85'%3E%3Ccircle cx='10' cy='30' r='1.700'/%3E%3Ccircle cx='30' cy='10' r='1.700'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 34px 34px, radial-gradient(90% 70% at 50% 20%, #9FB18C, #859972 60%, #6D815B); box-shadow: inset 0 0 0 1px rgba(243, 247, 236, .5), inset 0 12px 22px rgba(40, 52, 30, .28); }
+.liner::after { background: linear-gradient(118deg, rgba(255, 254, 248, 0) 28%, rgba(255, 254, 248, .2) 44%, rgba(255, 254, 248, 0) 58%), linear-gradient(to bottom, rgba(30, 40, 22, .22), rgba(30, 40, 22, 0) 22%); }
+.e-glow { background: radial-gradient(60% 45% at 50% 18%, rgba(255, 254, 246, .85), rgba(252, 232, 230, .4) 40%, rgba(252, 232, 230, 0) 75%); }
+.e-side--l { background: var(--tex) 0 0 / 192px repeat, linear-gradient(100deg, #FCEEEB, #F6DEDB 92%); }
+.e-side--r { background: var(--tex) 0 0 / 192px repeat, linear-gradient(260deg, #FBEBE8, #F4DAD7 92%); }
+.e-bottom { background: var(--tex) 0 0 / 192px repeat, linear-gradient(to bottom, #FEF3F0, #FAE6E3); }
+.tri--edge { background: #E0BCBB; }
+.tri--paper { background: var(--tex) 0 0 / 192px repeat, linear-gradient(to bottom, #FFF8F5, #FCEEEB 60%, #F8E3E0); }
+.tri--in { background: var(--tex) 0 0 / 192px repeat, linear-gradient(to top, #EACBCA, #F1D8D6); }
+.shade { background: linear-gradient(to bottom, rgba(96, 58, 62, .5), rgba(96, 58, 62, .22)); }
+.gold::before { background: linear-gradient(105deg, rgba(255, 252, 250, 0) 43%, rgba(255, 252, 250, .85) 50%, rgba(255, 252, 250, 0) 57%); }
+.spark { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C13 8.500 15.500 11 24 12 15.500 13 13 15.500 12 24 11 15.500 8.500 13 0 12 8.500 11 11 8.500 12 0Z' fill='%23FFFEFB'/%3E%3C/svg%3E") center / 45% no-repeat, radial-gradient(circle, rgba(246, 200, 200, .85) 0, rgba(243, 188, 190, .36) 20%, rgba(243, 188, 190, 0) 46%); }
+.crumb { background: #F6F0E6; }
+.kranz { left: 50%; top: 52%; width: calc(var(--ew) * .57); aspect-ratio: 440 / 170; transform: translate(-50%, -58%) translateZ(3.8px); pointer-events: none; }
+.kranz img { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 3px 3px rgba(92, 60, 60, .24)); }
+.kranz .kranz__l { left: -16%; }
+.kranz .kranz__r { left: 16%; }
+.kranz__l { clip-path: inset(-10% 50% -10% -10%); transform-origin: 40% 70%; }
+.kranz__r { clip-path: inset(-10% -10% -10% 50%); transform-origin: 60% 70%; }
+.is-opening .kranz__l { animation: kranzLinks .75s cubic-bezier(.4, .1, .6, 1) .16s forwards; }
+.is-opening .kranz__r { animation: kranzRechts .75s cubic-bezier(.4, .1, .6, 1) .16s forwards; }
+@keyframes kranzLinks { 40% { opacity: 1; } to { opacity: 0; transform: translate(-22%, 16%) rotate(-16deg); } }
+@keyframes kranzRechts { 40% { opacity: 1; } to { opacity: 0; transform: translate(22%, 16%) rotate(16deg); } }
+.e-card { background: var(--tex) 0 0 / 260px repeat, radial-gradient(120% 90% at 50% 30%, #FFFEFB 0%, #FBF8F0 58%, #F4F1E6 100%); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 0 0 .5px rgba(112, 130, 94, .35), 0 1.5px 0 #E3E6D8, 0 2.5px 0 #CDD3BF, 0 4px 7px rgba(62, 74, 50, .22), 0 18px 34px -12px rgba(62, 74, 50, .4); }
+.e-card::before { border-color: rgba(138, 156, 120, .75); box-shadow: inset 0 0 0 3px rgba(255, 254, 251, .6), inset 0 0 0 4px rgba(214, 160, 163, .4); }
+.card__names span { background: linear-gradient(100deg, #56684A 0%, #7E926B 20%, #A9BB95 36%, #6B7E5B 52%, #93A680 70%, #5F7252 100%); -webkit-background-clip: text; background-clip: text; }
+.card__eyebrow { color: #A05A64; }
+.card__date { color: #46563A; }
+.card__rule { background: linear-gradient(90deg, rgba(160, 90, 100, 0), rgba(160, 90, 100, .6), rgba(160, 90, 100, 0)); }
+#bloom { background: radial-gradient(circle at 50% 46%, #FFFEFB 0, #FDF6F2 30%, #F9ECE9 62%, #FBF8F0 100%); }
+.ko__rolle { margin-top: -.1rem; font: italic 400 1.02rem/1.2 var(--f-body); color: var(--wax); }
+.ko li:nth-child(4n/**/+2) .ko__rolle, .ko li:nth-child(4n/**/+3) .ko__rolle { color: #55674A; }
+.ko .ko__text { max-width: 22ch; padding-inline: .3rem; font-size: .98rem; line-height: 1.4; white-space: normal; text-align: center; color: var(--ink-soft); }
 </style>
 </head>
 <body>
@@ -1006,10 +1049,11 @@ Guntramsdorf</p>
             <div class="e-flap__back">
               <div class="tri tri--in"></div>
               <div class="tri tri--liner"><div class="liner"></div></div>
-              <div class="tri tri--in shade" id="shade-back" style="background:linear-gradient(to top, rgba(40, 14, 14, .6), rgba(40, 14, 14, .3))"></div>
+              <div class="tri tri--in shade" id="shade-back" style="background:linear-gradient(to top, rgba(40, 52, 30, .55), rgba(40, 52, 30, .25))"></div>
             </div>
           </div>
           <div class="seal-low"><div class="seal-half seal-half--bot" id="seal-bot"><img src="img/seal-bot.webp" alt=""></div></div>
+          <div class="kranz" aria-hidden="true"><img class="kranz__l" src="img/girlande.svg" alt=""><img class="kranz__r" src="img/girlande.svg" alt=""></div>
           <button class="seal" id="seal" type="button" aria-label="Siegel antippen und Einladung öffnen">
             <span class="seal__shadow" aria-hidden="true"></span>
             <img src="img/seal.webp" width="640" height="640" alt="">
@@ -1328,7 +1372,7 @@ window.LM = (() => {
 
   // Ansprechpartner
   $("d-kontakte").innerHTML = (D.kontakte || []).map((c) => { const n = String(c.telefon).replace(/[^\d+]/g, "").replace(/^00/, "+").replace(/^0/, "+43");
-    return `<li><span class="ko__kreis" aria-hidden="true">${esc(String(c.name).trim()[0])}</span><h3>${esc(c.name)}</h3><p>${esc(c.telefon)}</p><a class="btn" href="tel:${esc(n)}" aria-label="${esc(c.name)} anrufen">Anrufen</a></li>`; }).join("");
+    return `<li><span class="ko__kreis" aria-hidden="true">${esc(String(c.name).trim()[0])}</span><h3>${esc(c.name)}</h3>${c.rolle ? `<span class="ko__rolle">${esc(c.rolle)}</span>` : ""}${c.text ? `<p class="ko__text">${esc(c.text)}</p>` : ""}<p>${esc(c.telefon)}</p><a class="btn" href="tel:${esc(n)}" aria-label="${esc(c.name)} anrufen">Anrufen</a></li>`; }).join("");
 
   return { beginn: wien(trau), iso: utc.toISOString().slice(0, 10), trauung: trau, breite: +D.breite, laenge: +D.laenge, tagKurz: form({ weekday: "long", day: "numeric", month: "long" }) };
 })();
