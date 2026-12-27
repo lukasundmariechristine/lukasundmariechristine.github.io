@@ -1,50 +1,57 @@
 /* =====================================================================
    ALLE ANGABEN ZUR HOCHZEIT VON LUKAS & MARIE-CHRISTINE
-
-   So geht es:
-   1. Text zwischen die Anführungszeichen "" schreiben.
-   2. Was leer bleibt, steht auf der Seite als „folgt“.
-   3. Die Beistriche am Zeilenende stehen lassen.
+   Text zwischen den Anführungszeichen "" ändern, speichern, fertig.
+   Die Beistriche am Zeilenende bitte stehen lassen.
    ===================================================================== */
 window.HOCHZEIT = {
 
-  // Wann (Datum als Tag.Monat.Jahr, z. B. "26.6.2027", Uhrzeiten z. B. "13:00")
-  datum: "",
-  treffpunkt: "",
-  trauung: "",
-  ende: "",
+  datum: "13.2.2027",
+  trauung: "14:00",     // darauf zählt der Countdown
 
-  // Wo
-  ort: "",          // Name der Location
-  gemeinde: "",     // z. B. "Musterort"
-  adresse: "",      // z. B. "Musterstraße 1, 1234 Musterort"
-  ortText: "",      // ein Satz zum Ort
-  breite: "",       // Koordinaten für die Wettervorhersage, z. B. "48.1434"
-  laenge: "",       // z. B. "16.9763"
+  ort: "Heuriger Habacht",
+  gemeinde: "Guntramsdorf",
+  adresse: "Hauptstraße 38, 2353 Guntramsdorf",
 
-  // Zusagen und Liedwünsche
-  whatsapp: "",     // Nummer, an die die Zusagen gehen, z. B. "+43 660 1234567"
-  zusageBis: "",    // z. B. "1. März 2027"
-  tabelle: "",      // Adresse der eigenen Google-Tabelle, falls gewünscht
+  // bild: herz, ringe, glas, torte, tafel, musik, wuerfel, uhr
+  ablauf: [
+    { zeit: "13:30", was: "Ankommen",               bild: "herz",    text: "Bitte kommt zwischen 13:30 und 13:45 Uhr." },
+    { zeit: "14:00", was: "Trauung",                bild: "ringe",   text: "Wir geben uns das Ja-Wort." },
+    { zeit: "14:30", was: "Aperitif & Agape",       bild: "glas",    text: "" },
+    { zeit: "15:00", was: "Hochzeitstorte & Kaffee", bild: "torte",  text: "" },
+    { zeit: "18:00", was: "Tafel",                  bild: "tafel",   text: "Den Sitzplan findet ihr vor Ort." },
+    { zeit: "20:00", was: "Hochzeitstanz",          bild: "musik",   text: "" },
+    { zeit: "20:30", was: "Spiele",                 bild: "wuerfel", text: "" },
+    { zeit: "02:00", was: "Sperrstunde",            bild: "uhr",     text: "" }
+  ],
 
-  // Texte
-  abendessen: "",
-  getraenke: "",
-  mitternacht: "",
-  parken: "",
-  hotels: "",
-  heimfahrt: "",
-  geschenke: "",
+  // Am Tag der Trauung erreichbar
+  kontakte: [
+    { name: "Vanessa",     telefon: "0664 4201479" },
+    { name: "Ann-Kathrin", telefon: "0664 1006082" },
+    { name: "Noah",        telefon: "0676 3142566" },
+    { name: "Jakob",       telefon: "0690 10116660" }
+  ],
 
-  // Fotos: Bilder in den Ordner img laden und hier den Namen eintragen, z. B. "img/wir.jpg"
-  titelfoto: "",
-  rubbelfoto: "",
-  momente: [],      // z. B. ["img/1.jpg", "img/2.jpg"]
-  ortsfotos: [],
-
-  // Trauzeugen (Zeilen dürfen kopiert werden)
-  trauzeugen: [
-    { rolle: "Trauzeugin der Braut",       name: "", titel: "", text: "", telefon: "", foto: "" },
-    { rolle: "Trauzeuge des Bräutigams",   name: "", titel: "", text: "", telefon: "", foto: "" }
+  // Fotos der Reihe nach: [Datei, Bildunterschrift]
+  momente: [
+    ["img/foto-01.webp", "Unser erstes gemeinsames Foto"],
+    ["img/foto-02.webp", "Ausflug am Schneeberg"],
+    ["img/foto-03.webp", "Mit dem Fahrrad unterwegs"],
+    ["img/foto-04.webp", "Mit dem Fahrrad unterwegs"],
+    ["img/foto-05.webp", "Urlaub im Waldviertel"],
+    ["img/foto-06.webp", "Sponsion"],
+    ["img/foto-07.webp", "Sommer zu zweit"],
+    ["img/foto-08.webp", "Sponsion"],
+    ["img/foto-09.webp", "Urlaub in Irland"],
+    ["img/foto-10.webp", "Urlaub in Irland"],
+    ["img/foto-11.webp", "Urlaub in Irland"],
+    ["img/foto-12.webp", "Zunge raus!"],
+    ["img/foto-13.webp", "Urlaub in Hinterstoder"],
+    ["img/foto-14.webp", "Urlaub in Norwegen"],
+    ["img/foto-15.webp", "Urlaub in Norwegen"],
+    ["img/foto-16.webp", "Urlaub in Norwegen"],
+    ["img/foto-17.webp", "Für unsere Einladung"],
+    ["img/foto-18.webp", "Für unsere Einladung"],
+    ["img/foto-19.webp", "Urlaub in Umag"]
   ]
 };
