@@ -12,6 +12,16 @@ window.HOCHZEIT = {
   gemeinde: "Guntramsdorf",
   adresse: "Hauptstraße 38, 2353 Guntramsdorf",
 
+  // Fotos vom Ort: [Datei, Beschreibung, Form]  (Form: breit, quer oder hoch)
+  ortsfotos: [
+    ["img/ort-1.webp", "Blick durch den Torbogen in den Saal", "breit"],
+    ["img/ort-2.webp", "Gedeckte Tafel vor der Steinwand", "quer"],
+    ["img/ort-3.webp", "Gedeckte Tische bei den Bogenfenstern", "quer"],
+    ["img/ort-4.webp", "Tischschmuck in Salbeigrün", "hoch"],
+    ["img/ort-5.webp", "Lange Tafel mit Eukalyptus", "hoch"],
+    ["img/ort-6.webp", "Der Saal des Heurigen Habacht", "breit"]
+  ],
+
   // bild: herz, ringe, glas, torte, tafel, musik, wuerfel, uhr
   ablauf: [
     { zeit: "13:30", was: "Ankommen",               bild: "herz",    text: "Bitte kommt zwischen 13:30 und 13:45 Uhr." },
