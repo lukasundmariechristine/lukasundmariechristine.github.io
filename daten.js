@@ -42,27 +42,27 @@ window.HOCHZEIT = {
     { name: "Jakob",       telefon: "0690 10116660" }
   ],
 
-  // Fotos der Reihe nach: [Datei, Bildunterschrift]
+  // Fotos der Reihe nach: [Datei, Bildunterschrift, Form]  (Form: quer oder hoch)
   momente: [
-    ["img/foto-01.webp", "Unser erstes gemeinsames Foto"],
-    ["img/foto-02.webp", "Ausflug am Schneeberg"],
-    ["img/foto-03.webp", "Mit dem Fahrrad unterwegs"],
-    ["img/foto-04.webp", "Mit dem Fahrrad unterwegs"],
-    ["img/foto-05.webp", "Urlaub im Waldviertel"],
-    ["img/foto-06.webp", "Sponsion"],
-    ["img/foto-07.webp", "Sommer zu zweit"],
-    ["img/foto-08.webp", "Sponsion"],
-    ["img/foto-09.webp", "Urlaub in Irland"],
-    ["img/foto-10.webp", "Urlaub in Irland"],
-    ["img/foto-11.webp", "Urlaub in Irland"],
-    ["img/foto-12.webp", "Zunge raus!"],
-    ["img/foto-13.webp", "Urlaub in Hinterstoder"],
-    ["img/foto-14.webp", "Urlaub in Norwegen"],
-    ["img/foto-15.webp", "Urlaub in Norwegen"],
-    ["img/foto-16.webp", "Urlaub in Norwegen"],
-    ["img/foto-17.webp", "Für unsere Einladung"],
-    ["img/foto-18.webp", "Für unsere Einladung"],
-    ["img/foto-19.webp", "Urlaub in Umag"],
-    ["img/foto-20.webp", "Urlaub in Umag"]
+    ["img/foto-01.webp", "Unser erstes gemeinsames Foto", "quer"],
+    ["img/foto-02.webp", "Ausflug am Schneeberg", "quer"],
+    ["img/foto-03.webp", "Mit dem Fahrrad unterwegs", "hoch"],
+    ["img/foto-04.webp", "Mit dem Fahrrad unterwegs", "quer"],
+    ["img/foto-05.webp", "Urlaub im Waldviertel", "hoch"],
+    ["img/foto-06.webp", "Sponsion", "hoch"],
+    ["img/foto-07.webp", "Sommer zu zweit", "hoch"],
+    ["img/foto-08.webp", "Sponsion", "hoch"],
+    ["img/foto-09.webp", "Urlaub in Irland", "quer"],
+    ["img/foto-10.webp", "Urlaub in Irland", "quer"],
+    ["img/foto-11.webp", "Urlaub in Irland", "quer"],
+    ["img/foto-12.webp", "Zunge raus!", "quer"],
+    ["img/foto-13.webp", "Urlaub in Hinterstoder", "quer"],
+    ["img/foto-14.webp", "Urlaub in Norwegen", "hoch"],
+    ["img/foto-15.webp", "Urlaub in Norwegen", "quer"],
+    ["img/foto-16.webp", "Urlaub in Norwegen", "hoch"],
+    ["img/foto-17.webp", "Für unsere Einladung", "hoch"],
+    ["img/foto-18.webp", "Für unsere Einladung", "hoch"],
+    ["img/foto-19.webp", "Urlaub in Umag", "quer"],
+    ["img/foto-20.webp", "Urlaub in Umag", "quer"]
   ]
 };
