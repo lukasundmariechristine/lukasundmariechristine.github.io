@@ -841,6 +841,7 @@ body::after { right: calc(50% - 33rem - 10.5rem); }
 }
 .timeline li { align-items: center; padding-block: 1.05rem; }
 .timeline time { display: grid; justify-items: start; gap: .3rem; }
+.timeline time small { font: italic 400 1rem/1 var(--f-display); margin-bottom: -.1rem; }
 .timeline time svg { width: 2.7rem; height: 2.7rem; opacity: .75; transition: opacity .35s; }
 .timeline li.is-reached time svg { opacity: 1; }
 .tl__dot { top: 50%; }
@@ -1300,14 +1301,15 @@ window.LM = (() => {
     torte: `<path fill="${R}" d="M17 11h14v8H17z"/><path fill="${S}" d="M13 19h22v10H13z"/><path fill="#F6E2D9" d="M8 29h32v11H8z"/><path ${G} d="M17 19v-8h14v8M13 29V19h22v10M8 40V29h32v11zM5 40h38M24 11V7M13 23c2.500 2.500 5 2.500 7.300 0 2.500 2.500 5 2.500 7.400 0 2.400 2.500 4.900 2.500 7.300 0M8 33.500c2.700 2.500 5.300 2.500 8 0 2.700 2.500 5.300 2.500 8 0 2.700 2.500 5.300 2.500 8 0 2.700 2.500 5.300 2.500 8 0"/><circle cx="24" cy="5" r="1.800" fill="${R}" stroke="#75876A" stroke-width="1.200"/>`,
     tafel: `<circle cx="24" cy="24" r="12.500" fill="#FFFDF8"/><circle cx="24" cy="24" r="7" fill="${S}"/><path ${G} d="M36.500 24a12.500 12.500 0 1 1-25 0 12.500 12.500 0 0 1 25 0zM31 24a7 7 0 1 1-14 0 7 7 0 0 1 14 0zM5 9v8M8 9v8M2 9v5a3 3 0 0 0 3 3h0a3 3 0 0 0 3-3M5 17v22M43 39V9c-3 2-4 7-4 14h4"/>`,
     musik: `<ellipse cx="14" cy="36" rx="6" ry="4.600" transform="rotate(-18 14 36)" fill="${R}"/><ellipse cx="34" cy="32" rx="6" ry="4.600" transform="rotate(-18 34 32)" fill="${R}"/><path ${G} d="M19.800 35V12L40 8v23M19.800 18 40 14M8.200 37.800c.7 2.400 3.700 3.200 6.900 2.200 3.100-1 5.300-3.500 4.600-5.800-.7-2.400-3.800-3.300-6.900-2.300-3.100 1-5.300 3.500-4.600 5.900zM28.300 33.800c.7 2.400 3.700 3.200 6.900 2.200 3.100-1 5.300-3.500 4.600-5.800-.7-2.400-3.800-3.300-6.900-2.300-3.100 1-5.300 3.500-4.600 5.900z"/>`,
+    tanz: `<path fill="${S}" d="M10.500 17h9l1 13h-11z"/><path fill="${R}" d="M30 17h6l6 20H24z"/><path ${G} d="M10.500 17h9l1 13h-11zM12 30v12M18 30v12M30 17h6l6 20H24zM30 37v5M36 37v5M19.500 18.500 25 12l5 6M10.500 18.500 6 27M36 18.500l5.500 6"/><circle cx="15" cy="10" r="4" fill="#F6E2D9" stroke="#75876A" stroke-width="1.700"/><circle cx="33" cy="10" r="4" fill="#F6E2D9" stroke="#75876A" stroke-width="1.700"/>`,
     wuerfel: `<path fill="#FFFDF8" d="M24 5 40 14v19L24 43 8 33V14z"/><path fill="${S}" d="M24 23.500 40 14v19L24 43z"/><path ${G} d="M24 5 40 14v19L24 43 8 33V14zM8 14l16 9.500L40 14M24 23.500V43"/><g fill="#A05A64"><ellipse cx="24" cy="14" rx="2.400" ry="1.600"/><ellipse cx="13" cy="24" rx="1.400" ry="1.900"/><ellipse cx="19" cy="33.500" rx="1.400" ry="1.900"/><ellipse cx="29" cy="28" rx="1.400" ry="1.900"/><ellipse cx="35" cy="31" rx="1.400" ry="1.900"/></g>`,
     uhr: `<circle cx="24" cy="26" r="14" fill="#F6E2D9"/><path ${G} d="M38 26a14 14 0 1 1-28 0 14 14 0 0 1 28 0zM24 17v9l6 4M14 38l-3 4M34 38l3 4M8 14c0-4 3-7 7-7M40 14c0-4-3-7-7-7M24 12V7M21 7h6"/>`
   };
-  $("d-plan").innerHTML = plan.map((a) => `<li><span class="tl__dot" aria-hidden="true"></span><time>${bild[a.bild] ? `<svg viewBox="0 0 48 48" aria-hidden="true">${bild[a.bild]}</svg>` : ""}${esc(a.zeit)}</time><div><h3>${esc(a.was)}</h3>${a.text ? `<p>${esc(a.text)}</p>` : ""}</div></li>`).join("");
+  $("d-plan").innerHTML = plan.map((a) => `<li><span class="tl__dot" aria-hidden="true"></span><time>${bild[a.bild] ? `<svg viewBox="0 0 48 48" aria-hidden="true">${bild[a.bild]}</svg>` : ""}${a.vor ? `<small>${esc(a.vor)}</small> ` : ""}<span>${esc(a.zeit)}</span></time><div><h3>${esc(a.was)}</h3>${a.text ? `<p>${esc(a.text)}</p>` : ""}</div></li>`).join("");
 
   // Kalendereintrag vom ersten bis zum letzten Punkt im Ablauf
   const a0 = plan[0]?.zeit || trau, a1 = plan[plan.length - 1]?.zeit || "23:59", von = wien(a0), bis = wien(a1, a1 <= a0 ? 1 : 0), k = (x) => new Date(x).toISOString().replace(/[-:]|\.\d{3}/g, "");
-  const titel = "Hochzeit von Lukas & Marie-Christine", wo = [ort, adr].join(", "), info = "Trauung um " + trau + " Uhr. " + (plan[0]?.text || "");
+  const titel = "Hochzeit von Lukas & Marie-Christine", wo = [ort, adr].join(", "), info = ("Trauung um " + trau + " Uhr. " + (plan[0]?.text || "")).trim();
   $("d-gcal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(titel) + "&dates=" + k(von) + "/" + k(bis) + "&ctz=Europe/Vienna&location=" + encodeURIComponent(wo) + "&details=" + encodeURIComponent(info);
   const f = (x) => x.replace(/([,;\\])/g, "\\$1");
   $("d-ics").href = URL.createObjectURL(new Blob([["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Hochzeit//Einladung//DE", "METHOD:PUBLISH", "BEGIN:VEVENT", "UID:hochzeit-lukas-marie-christine", "DTSTAMP:" + k(Date.now()), "DTSTART:" + k(von), "DTEND:" + k(bis), "SUMMARY:" + f(titel), "DESCRIPTION:" + f(info), "LOCATION:" + f(wo), "END:VEVENT", "END:VCALENDAR", ""].join("\r\n")], { type: "text/calendar" }));

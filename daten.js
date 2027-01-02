@@ -23,16 +23,17 @@ window.HOCHZEIT = {
     ["img/ort-6.webp", "Der Saal des Heurigen Habacht", "breit"]
   ],
 
-  // bild: herz, ringe, glas, torte, tafel, musik, wuerfel, uhr
+  // bild: herz, ringe, glas, torte, tafel, musik, tanz, wuerfel, uhr
+  // vor: kleines Wort vor der Uhrzeit, zum Beispiel "ab" oder "ab ca.", darf fehlen
   ablauf: [
-    { zeit: "13:30", was: "Ankommen",               bild: "herz",    text: "Bitte kommt zwischen 13:30 und 13:45 Uhr." },
-    { zeit: "14:00", was: "Trauung",                bild: "ringe",   text: "Wir geben uns das Ja-Wort." },
-    { zeit: "14:30", was: "Aperitif & Agape",       bild: "glas",    text: "" },
-    { zeit: "15:00", was: "Hochzeitstorte & Kaffee", bild: "torte",  text: "" },
-    { zeit: "18:00", was: "Tafel",                  bild: "tafel",   text: "Den Sitzplan findet ihr vor Ort." },
-    { zeit: "20:00", was: "Hochzeitstanz",          bild: "musik",   text: "" },
-    { zeit: "20:30", was: "Spiele",                 bild: "wuerfel", text: "" },
-    { zeit: "02:00", was: "Sperrstunde",            bild: "uhr",     text: "" }
+    { zeit: "13:30", vor: "ab",     was: "Ankunft",       bild: "herz",  text: "" },
+    { zeit: "14:00",                was: "Trauung",       bild: "ringe", text: "Wir geben uns das Ja-Wort." },
+    { zeit: "14:30", vor: "ab ca.", was: "Agape",         bild: "glas",  text: "" },
+    { zeit: "15:00", vor: "ab ca.", was: "Torte",         bild: "torte", text: "" },
+    { zeit: "18:00",                was: "Tafel",         bild: "tafel", text: "Den Sitzplan findet ihr vor Ort." },
+    { zeit: "20:45",                was: "Hochzeitstanz", bild: "musik", text: "Danach Party und Spiele." },
+    { zeit: "00:00",                was: "Quadrille",     bild: "tanz",  text: "" },
+    { zeit: "02:00",                was: "Sperrstunde",   bild: "uhr",   text: "" }
   ],
 
   // Am Tag der Trauung erreichbar  (text: ein Satz über die Person, darf leer bleiben)
